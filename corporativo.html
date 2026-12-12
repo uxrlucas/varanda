@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Corporativo · jogo de conversa da Varanda</title>
+  <meta name="description" content="Corporativo: o jogo de cartas pra narrar suas experiências mais arrombadas na firma. Jogo de conversa, sem vencedor, em dupla ou na roda de amigos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Outfit:wght@400;600;700&family=Space+Mono:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Filtro de textura de carimbo, usado pela classe .carimbo -->
+  <svg aria-hidden="true" width="0" height="0" style="position: absolute">
+    <filter id="carimbo">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="ruido"></feTurbulence>
+      <feColorMatrix in="ruido" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.3 1.55" result="mascara"></feColorMatrix>
+      <feComposite in="SourceGraphic" in2="mascara" operator="in"></feComposite>
+    </filter>
+  </svg>
+
+  <div class="aviso">ADESIVOS DE PRESENTE EM TODO PEDIDO · BONÉ GRÁTIS ACIMA DE R$ 300</div>
+
+  <header class="container cabecalho">
+    <a class="logo" href="index.html">Varanda</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="index.html#jogos">Jogos</a>
+      <a href="#sobre">Sobre o Corporativo</a>
+      <a class="botao botao--quente" href="#comprar">Comprar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="topo" class="container produto">
+      <div class="produto__texto">
+        <p class="kicker"><a href="index.html#jogos" style="color: inherit">Jogos da Varanda</a> · Jogo de conversa</p>
+        <h1>Corporativo</h1>
+        <p class="produto__slogan">Narre suas experiências mais arrombadas.</p>
+        <p>Todo mundo tem uma história da firma que ninguém acredita. A reunião que podia ser um e-mail, o chefe que sumiu na hora H, o "conforme alinhado" que ninguém alinhou, o happy hour que virou caso de RH. O Corporativo é o baralho pra contar tudo isso, em dupla ou na roda de amigos. Ninguém ganha. Todo mundo desabafa.</p>
+        <ul class="ficha" aria-label="Ficha do jogo">
+          <li>2 OU MAIS PESSOAS</li>
+          <li>18+</li>
+          <li>SEM VENCEDOR</li>
+          <li>[Nº] CARTAS</li>
+        </ul>
+        <div class="compra" id="comprar">
+          <p class="preco">R$ [PREÇO]<small>+ cartela de adesivos de presente</small></p>
+          <!-- Trocar # pelo link de compra quando a loja estiver configurada -->
+          <a class="botao botao--escuro" href="#">Comprar</a>
+        </div>
+      </div>
+
+      <div class="cena">
+        <div class="cena__parede tecido" aria-hidden="true"></div>
+        <div class="cena__trilho" aria-hidden="true"></div>
+        <div class="postit postit--a" aria-hidden="true">reunião às 17h50 de sexta</div>
+        <div class="postit postit--b" aria-hidden="true">conforme alinhado</div>
+        <div class="postit postit--c" aria-hidden="true">quem pegou meu iogurte?</div>
+        <div class="postit postit--d" aria-hidden="true">isso é escopo de quem?</div>
+        <div class="postit postit--e" aria-hidden="true">metas do semestre: sobreviver</div>
+        <div class="cena__mesa" aria-hidden="true"></div>
+
+        <div class="palco" data-girar data-rx="-8" data-ry="-24" tabindex="0" role="img" aria-label="Caixa do jogo Corporativo em 3D. Na frente, a ilustração de um computador de tubo num cubículo de escritório antiquado. Arraste ou use as setas do teclado para girar.">
+          <div class="caixa giratorio">
+            <div class="face face--frente tecido">
+              <div class="arte">
+                <div class="arte__lampada"></div>
+                <div class="arte__topo">
+                  <span class="arte__marca">VARANDA · JOGO DE CONVERSA</span>
+                  <span class="arte__titulo">CORPORATIVO</span>
+                  <span class="arte__slogan">Narre suas experiências mais arrombadas.</span>
+                </div>
+                <div class="postit postit--a">reunião às 17h50</div>
+                <div class="postit postit--b">conforme alinhado</div>
+                <div class="arte__mesa"></div>
+                <div class="monitor">
+                  <div class="monitor__corpo"><div class="monitor__tela">C:\&gt; ATA_FINAL_<br>v7_AGORA_VAI<span class="cursor"></span></div><span class="monitor__led"></span></div>
+                  <div class="monitor__pe"></div>
+                </div>
+                <div class="teclado"></div>
+                <div class="caneca"></div>
+                <div class="planta"><div class="planta__vaso"></div><div class="planta__folha"></div><div class="planta__folha"></div><div class="planta__folha"></div></div>
+                <div class="arte__listras"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="face face--tras">
+              <p class="verso__titulo">Corporativo</p>
+              <p class="verso__slogan">Narre suas experiências mais arrombadas.</p>
+              <p class="verso__texto">A reunião que podia ser um e-mail, o chefe que sumiu na hora H, o happy hour que virou caso de RH. Tira uma carta e conta a sua. Ninguém ganha, todo mundo desabafa.</p>
+              <p class="verso__ficha">2 OU MAIS PESSOAS · 18+<br>SEM VENCEDOR · [Nº] CARTAS</p>
+              <div class="verso__rodape"><span class="verso__marca">Varanda</span><span class="codigo"></span></div>
+            </div>
+            <div class="face face--dir">
+              <div class="lateral">
+                <span class="lateral__info">JOGO DE CONVERSA · 18+</span>
+                <span class="lateral__nome">Corporativo</span>
+                <div class="lateral__listras"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="face face--esq">
+              <div class="lateral">
+                <span class="lateral__info">FEITO NO BRASIL</span>
+                <span class="lateral__nome">Varanda</span>
+                <div class="lateral__listras"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="face face--topo"><span class="logo-caixa">Varanda</span></div>
+            <div class="face face--base"></div>
+          </div>
+          <div class="sombra"></div>
+        </div>
+        <p class="cena__dica" aria-hidden="true">ARRASTE PARA GIRAR A CAIXA</p>
+      </div>
+    </section>
+
+    <div class="listras" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+
+    <section id="sobre" class="container secao">
+      <div class="secao__topo">
+        <p class="kicker">O jogo</p>
+        <h2 class="titulo-secao">Desabafo em forma de baralho.</h2>
+      </div>
+      <div class="sobre">
+        <div class="sobre__texto">
+          <p>O Corporativo é um jogo de conversa: não tem placar, não tem vencedor e ninguém precisa ler manual. Cada carta puxa uma situação da vida na firma, e quem tira conta a sua.</p>
+          <p>Serve pra dupla no bar depois do expediente, pra roda de amigos que trabalha em lugares diferentes e pro amigo secreto do time, que finalmente vai ter assunto.</p>
+        </div>
+        <ul class="tipos" aria-label="Tipos de história">
+          <li class="tipo tipo--1"><strong>Engraçadas</strong><span>O microfone aberto que entregou tudo.</span></li>
+          <li class="tipo tipo--2"><strong>Raivosas</strong><span>O cliente que pediu pra ontem e respondeu depois de um mês.</span></li>
+          <li class="tipo tipo--3"><strong>Esdrúxulas</strong><span>A dinâmica de grupo mais estranha que você já fez.</span></li>
+          <li class="tipo tipo--4"><strong>Inusitadas</strong><span>O happy hour que terminou onde ninguém esperava.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="brindes" class="container secao">
+      <div class="secao__topo">
+        <p class="kicker">Brindes da Varanda</p>
+        <h2 class="titulo-secao">Quanto mais varanda, mais mimo.</h2>
+      </div>
+      <div class="brindes">
+        <div class="brinde brinde--1">
+          <p class="brinde__regra">TODO PEDIDO</p>
+          <h3>Cartela de adesivos</h3>
+          <p>Pra colar na baia e colecionar.</p>
+        </div>
+        <div class="brinde brinde--2">
+          <p class="brinde__regra">ACIMA DE R$ [VALOR]</p>
+          <h3>Chaveiro Varanda</h3>
+          <p>Pra levar a varanda no bolso.</p>
+        </div>
+        <div class="brinde brinde--3">
+          <p class="brinde__regra">ACIMA DE R$ 300</p>
+          <h3>Boné da casa</h3>
+          <p>Listrado, claro. Pra usar no próximo happy hour.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="clube" class="clube">
+      <div class="clube__sol" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="container clube__conteudo">
+        <h2 class="titulo-secao">Entra pro Clube da Varanda.</h2>
+        <p>Novidades, os próximos jogos e cupom de vez em quando. Sem spam: a gente também odeia e-mail que podia ser nada.</p>
+        <form class="formulario" id="form-clube" novalidate>
+          <label>Seu e-mail
+            <input type="email" name="email" placeholder="voce@email.com" autocomplete="email" required>
+          </label>
+          <button type="submit">Quero entrar</button>
+        </form>
+        <p class="formulario__retorno" id="retorno" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container rodape">
+    <a class="logo" href="index.html">Varanda</a>
+    <p>Feito no Brasil, com carinho · Instagram [@PERFIL]</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

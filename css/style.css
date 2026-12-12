@@ -85,7 +85,7 @@ a:hover { color: var(--abissal); }
 .cena__trilho { position: absolute; left: 0; right: 0; top: 0; height: 18px; background: linear-gradient(var(--menta), #6FA897); border-bottom: 3px solid var(--abissal); }
 .cena__mesa { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; background: var(--laranja); border-top: 3px solid var(--abissal); }
 .cena__mesa::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(0, 18, 25, .08) 0 2px, transparent 2px 22px); }
-.cena__dica { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); margin: 0; font-family: var(--mono); font-size: 12px; letter-spacing: .1em; color: var(--abissal); z-index: 5; white-space: nowrap; }
+.cena__dica { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); margin: 0; background: var(--areia); border: 2px solid var(--abissal); border-radius: 999px; padding: 2px 12px; font-family: var(--mono); font-size: 12px; letter-spacing: .1em; color: var(--abissal); z-index: 5; white-space: nowrap; }
 
 .postit { position: absolute; width: 96px; min-height: 96px; padding: 10px; font-family: var(--texto); font-weight: 700; font-size: 12.5px; line-height: 1.2; box-shadow: 3px 4px 0 rgba(0, 18, 25, .35); color: var(--abissal); }
 .cena > .postit--a { left: 34px; top: 52px; background: var(--ambar); transform: rotate(-6deg); }
@@ -213,7 +213,90 @@ a:hover { color: var(--abissal); }
 .rodape { display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center; padding-top: 40px; padding-bottom: 40px; }
 .rodape .logo { font-size: 32px; text-shadow: 2px 2px 0 var(--ambar); }
 
+
+/* ===== Home da Varanda ===== */
+.abertura { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding-top: 24px; padding-bottom: 72px; }
+.abertura__texto { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.marca { margin: 0; font-family: var(--titulo); font-size: clamp(64px, 9vw, 120px); line-height: .9; text-shadow: 6px 5px 0 var(--ambar); }
+.assinatura { margin: 0; font-family: var(--titulo); font-weight: 400; font-size: clamp(26px, 3.2vw, 40px); line-height: 1.1; color: var(--ferrugem); max-width: 560px; }
+.abertura__texto > p:not(.marca) { margin: 0; font-size: 19px; max-width: 520px; }
+.acoes { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* Cena da varanda com a cadeira */
+.varanda-cena { flex: 1 1 480px; min-width: 0; position: relative; height: 620px; border-radius: 24px; overflow: hidden; border: 3px solid var(--abissal); background: var(--areia); }
+.varanda-cena__ceu { position: absolute; left: 0; right: 0; top: 0; height: 330px; background: var(--areia); }
+.varanda-cena__sol { position: absolute; left: 50%; bottom: -150px; width: 420px; height: 420px; margin-left: -210px; border-radius: 50%; overflow: hidden; display: flex; flex-direction: column; gap: 10px; }
+.varanda-cena__sol span { flex: 1; }
+.varanda-cena__sol span:nth-child(1) { background: var(--ambar); }
+.varanda-cena__sol span:nth-child(2) { background: var(--laranja); }
+.varanda-cena__sol span:nth-child(3) { background: var(--ferrugem); }
+.varanda-cena__sol span:nth-child(4) { background: var(--tijolo); }
+.varanda-cena__sol span:nth-child(5) { background: var(--vinho); }
+.varanda-cena__guarda-corpo { position: absolute; left: 0; right: 0; top: 250px; height: 80px; border-top: 8px solid var(--abissal); background: repeating-linear-gradient(90deg, var(--abissal) 0 6px, transparent 6px 34px); }
+.varanda-cena__piso { position: absolute; left: 0; right: 0; top: 330px; bottom: 0; border-top: 3px solid var(--abissal); background: conic-gradient(from 45deg, var(--petroleo) 0 25%, var(--areia) 0 50%, var(--petroleo) 0 75%, var(--areia) 0) 0 0 / 56px 56px; }
+.varanda-cena__piso::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle, var(--ferrugem) 5px, transparent 6px) 0 0 / 56px 56px; opacity: .9; }
+
+/* Cadeira de madeira em 3D */
+.palco--cadeira { --l: 340px; --a: 380px; bottom: 60px; }
+.cadeira { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transform: rotateX(-12deg) rotateY(-35deg); }
+.peca { --m: #B5651D; --m-clara: #D98A3D; --m-escura: #8A4712; position: absolute; left: 50%; top: 50%; width: var(--w); height: var(--h); margin: calc(var(--h) / -2) 0 0 calc(var(--w) / -2); transform-style: preserve-3d; transform: translate3d(var(--x), var(--y), var(--z)); }
+.f { position: absolute; display: block; border: 2px solid var(--abissal); backface-visibility: hidden; }
+.f.fr, .f.bk { left: 0; top: 0; width: var(--w); height: var(--h); background: var(--m); }
+.f.fr { transform: translateZ(calc(var(--d) / 2)); }
+.f.bk { transform: rotateY(180deg) translateZ(calc(var(--d) / 2)); }
+.f.l, .f.r { top: 0; left: calc((var(--w) - var(--d)) / 2); width: var(--d); height: var(--h); background: var(--m-escura); }
+.f.r { transform: rotateY(90deg) translateZ(calc(var(--w) / 2)); }
+.f.l { transform: rotateY(-90deg) translateZ(calc(var(--w) / 2)); }
+.f.t, .f.b { left: 0; top: calc((var(--h) - var(--d)) / 2); width: var(--w); height: var(--d); }
+.f.t { transform: rotateX(90deg) translateZ(calc(var(--h) / 2)); background: var(--m-clara); }
+.f.b { transform: rotateX(-90deg) translateZ(calc(var(--h) / 2)); background: var(--m-escura); }
+/* palhinha no assento e no encosto: furinhos com fios cruzados, como a trama de cadeira de vó */
+.assento .f.t, .encosto .f.fr, .encosto .f.bk {
+  background-color: #E8C47E;
+  background-image:
+    radial-gradient(circle, #4A2408 0 4.4px, transparent 5px),
+    repeating-linear-gradient(45deg, transparent 0 5px, rgba(160, 106, 36, .9) 5px 8px, transparent 8px 16px),
+    repeating-linear-gradient(-45deg, transparent 0 5px, rgba(160, 106, 36, .9) 5px 8px, transparent 8px 16px),
+    repeating-linear-gradient(0deg, #F6DDA8 0 3px, transparent 3px 16px),
+    repeating-linear-gradient(90deg, #F6DDA8 0 3px, transparent 3px 16px);
+  background-size: 16px 16px, auto, auto, auto, auto;
+  background-position: 8px 8px, 0 0, 0 0, 0 0, 0 0;
+  box-shadow: inset 0 0 0 9px var(--m), inset 0 0 0 11px #4A2408;
+}
+.sombra--cadeira { left: 8%; right: 8%; bottom: -26px; }
+
+/* Vitrine de jogos */
+.vitrine { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+.jogo { display: flex; flex-direction: column; background: var(--branco-papel); border: 3px solid var(--abissal); border-radius: var(--raio); overflow: hidden; color: var(--abissal); text-decoration: none; transition: transform .2s, box-shadow .2s; }
+a.jogo:hover { color: var(--abissal); transform: translateY(-4px); box-shadow: 8px 10px 0 var(--abissal); }
+.jogo__imagem { height: 340px; background: var(--ambar); display: flex; align-items: center; justify-content: center; border-bottom: 3px solid var(--abissal); overflow: hidden; }
+.mini-caixa { position: relative; flex: 0 0 auto; width: 250px; height: 340px; border: 3px solid var(--abissal); transform: rotate(-4deg) scale(.78); box-shadow: 12px 14px 0 rgba(0, 18, 25, .45); overflow: hidden; }
+.jogo__info { padding: 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.jogo__tipo { margin: 0; font-family: var(--mono); font-size: 12px; letter-spacing: .1em; color: var(--ferrugem); }
+.jogo__info h3 { margin: 0; font-family: var(--titulo); font-weight: 400; font-size: 30px; line-height: 1.05; }
+.jogo__info p:not(.jogo__tipo) { margin: 0; font-size: 16px; line-height: 1.45; }
+.jogo__compra { margin-top: auto; padding-top: 10px; display: flex; justify-content: space-between; align-items: center; }
+.jogo__preco { font-weight: 700; font-size: 18px; }
+.jogo__ver { font-weight: 700; color: var(--ferrugem); }
+.jogo--vazio { background: transparent; border-style: dashed; }
+.jogo__imagem--vazio { background: transparent; border-bottom: 3px dashed var(--abissal); }
+.jogo__imagem--vazio span { font-family: var(--titulo); font-size: 30px; line-height: 1.05; text-align: center; color: var(--abissal); opacity: .45; }
+
+/* O jeito da casa */
+.jeito { background: var(--petroleo); color: var(--areia); }
+.jeito .kicker { color: var(--ambar); }
+.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+.cartao { background: var(--abissal); border-radius: var(--raio); padding: 28px; display: flex; flex-direction: column; gap: 12px; }
+.cartao h3 { margin: 0; font-family: var(--titulo); font-weight: 400; font-size: 26px; line-height: 1.1; }
+.cartao p { margin: 0; line-height: 1.5; }
+
 @media (max-width: 640px) {
+  .varanda-cena { height: 520px; }
+  .varanda-cena__ceu { height: 250px; }
+  .varanda-cena__sol { width: 300px; height: 300px; margin-left: -150px; bottom: -120px; gap: 7px; }
+  .varanda-cena__guarda-corpo { top: 180px; height: 70px; }
+  .varanda-cena__piso { top: 250px; }
+  .palco--cadeira { transform: scale(.72); transform-origin: 50% 100%; bottom: 40px; }
   .cena { height: 540px; }
   .palco { bottom: 70px; transform: scale(.8); transform-origin: 50% 100%; }
   .cena > .postit { width: 78px; min-height: 78px; font-size: 10.5px; padding: 8px; }
