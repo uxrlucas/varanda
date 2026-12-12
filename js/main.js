@@ -82,22 +82,3 @@ document.querySelectorAll('[data-girar]').forEach((palco) => {
   aplicar();
   requestAnimationFrame(animar);
 });
-
-// Clube da Varanda: por enquanto só confirma na tela.
-// Quando houver um serviço de e-mail (ex.: Mailchimp ou Brevo), ligar aqui.
-const form = document.getElementById('form-clube');
-const retorno = document.getElementById('retorno');
-
-if (form) {
-  form.addEventListener('submit', (evento) => {
-    evento.preventDefault();
-    const email = form.email.value.trim();
-    if (!email || !form.email.checkValidity()) {
-      retorno.textContent = 'Confere o e-mail? Parece que falta alguma coisa.';
-      form.email.focus();
-      return;
-    }
-    retorno.textContent = 'Pronto, você tá no clube! Puxa uma cadeira.';
-    form.reset();
-  });
-}
