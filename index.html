@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Varanda · jogos para os momentos brasileiros</title>
-  <meta name="description" content="Jogos de cartas e quebra-cabeças com cara de fim de tarde dos anos 70. Feitos para a praia, a saideira, o arraiá e a viagem.">
+  <title>Corporativo · um jogo de conversa da Varanda</title>
+  <meta name="description" content="Corporativo: jogo de cartas de conversa e histórias da firma. Sem vencedor, só causo. Narre suas experiências mais arrombadas.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Outfit:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Outfit:wght@400;600;700&family=Space+Mono:wght@400;700&family=VT323&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -25,170 +25,128 @@
   <header class="container cabecalho">
     <a class="logo" href="#topo">Varanda</a>
     <nav class="menu" aria-label="Principal">
-      <a href="#colecoes">Coleções</a>
-      <a href="#presente">Presentes</a>
-      <a href="#brindes">Brindes</a>
-      <a class="botao botao--quente" href="#lista">Lista de espera</a>
+      <a href="#como-joga">Como joga</a>
+      <a href="#cartas">Cartas</a>
+      <a href="#presente">Presente</a>
+      <a class="botao botao--quente" href="#lista">Quero o meu</a>
     </nav>
   </header>
 
   <main>
-    <section id="topo" class="container abertura">
-      <div class="abertura__texto">
-        <p class="kicker">Jogos para os momentos brasileiros</p>
-        <h1>Puxa uma cadeira.</h1>
-        <p>Jogos de cartas e quebra-cabeças com cara de fim de tarde dos anos 70. Feitos para a praia, a saideira, o arraiá e a viagem. E bonitos o bastante para ficar na estante depois.</p>
-        <div class="acoes">
-          <a class="botao botao--escuro" href="#colecoes">Ver coleções</a>
-          <a class="botao botao--contorno" href="#presente">Montar um presente</a>
+    <section id="topo" class="container produto-destaque">
+      <div class="produto-destaque__texto">
+        <p class="kicker">Jogo nº 1 da Varanda</p>
+        <h1>Corporativo</h1>
+        <p class="produto-destaque__slogan">Narre suas experiências mais arrombadas.</p>
+        <p>Um jogo de cartas de conversa para contar as histórias da firma: as engraçadas, as de dar raiva, as esdrúxulas e as que ninguém acredita. Não tem vencedor. Tem causo.</p>
+        <ul class="ficha" aria-label="Ficha do jogo">
+          <li>2 OU MAIS PESSOAS</li>
+          <li>18+</li>
+          <li>SEM VENCEDOR</li>
+          <li>[Nº] CARTAS</li>
+        </ul>
+        <div class="compra">
+          <span class="preco">R$ [PREÇO]</span>
+          <a class="botao botao--escuro" href="#lista">Quero o meu</a>
+          <a class="botao botao--contorno" href="#como-joga">Como joga</a>
         </div>
       </div>
 
-      <div class="cena" aria-hidden="true">
-        <div class="cena__sol"><span></span><span></span><span></span><span></span><span></span></div>
-        <div class="cena__textura reticula-clara"></div>
-        <div class="cena__mar"></div>
-        <div class="cena__calcadao"></div>
-        <div class="caixinha caixinha--areia">
-          <div class="caixinha__listras"><span></span><span></span><span></span></div>
-          <div class="caixinha__nome">Papo de<br>Areia</div>
+      <div class="cena" role="img" aria-label="Ilustração da caixa do jogo: um cubo em forma de monitor antigo sobre uma mesa de escritório, em frente a uma divisória de baia com post-its">
+        <div class="cena__parede tecido-baia"></div>
+        <div class="cena__trilho"></div>
+        <div class="postit postit--1">reunião às 17h50 de sexta</div>
+        <div class="postit postit--2">conforme alinhado</div>
+        <div class="postit postit--3">quem pegou meu iogurte?</div>
+        <div class="cena__selo carimbo">SEM<br>VENCEDOR<br>SÓ CAUSO</div>
+        <div class="cena__mesa"></div>
+        <div class="cubo-palco">
+          <div class="cubo">
+            <div class="cubo__face cubo__face--topo"></div>
+            <div class="cubo__face cubo__face--lado tecido-baia">
+              <div class="cubo__cracha">CRACHÁ<br>NOME: ________<br>SETOR: o do café</div>
+              <div class="cubo__listras"><span></span><span></span><span></span></div>
+            </div>
+            <div class="cubo__face cubo__face--frente">
+              <div class="tela">
+                <div>C:\&gt; VARANDA</div>
+                <div class="tela__titulo">CORPO-<br>RATIVO</div>
+                <div>&gt; conte a sua<span class="cursor"></span></div>
+              </div>
+              <span class="cubo__marca">Varanda</span>
+              <span class="cubo__led"></span>
+            </div>
+          </div>
         </div>
-        <div class="caixinha caixinha--menta">
-          <div class="cena__textura reticula"></div>
-          <div class="caixinha__nome">Saideira</div>
-          <div class="caixinha__copo"></div>
-        </div>
-        <div class="selo carimbo">FEITO<br>COM<br>CARINHO</div>
       </div>
     </section>
 
     <div class="listras" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
 
-    <section id="colecoes" class="container secao">
+    <section id="como-joga" class="container secao">
       <div class="secao__topo">
-        <p class="kicker">Coleções</p>
-        <h2 class="titulo-secao">Pra qual momento?</h2>
+        <p class="kicker">Como joga</p>
+        <h2 class="titulo-secao">Tira uma carta. Conta o causo.</h2>
+        <p>É um jogo de conversa: ninguém ganha, ninguém perde. Funciona em dupla, no happy hour ou na mesa inteira do amigo secreto da firma.</p>
       </div>
+      <ol class="passos">
+        <li class="passo">
+          <h3>Tire uma carta</h3>
+          <p>Cada carta traz uma situação do trabalho: a reunião sem fim, o chefe que sumiu, o "conforme alinhado".</p>
+        </li>
+        <li class="passo">
+          <h3>Conte a sua história</h3>
+          <p>Quem tirou a carta conta a sua versão. Pode ser engraçada, raivosa, esdrúxula ou inusitada. Vale exagerar um pouquinho.</p>
+        </li>
+        <li class="passo">
+          <h3>Puxe a roda</h3>
+          <p>Quem se identificou comenta ou conta a sua. A próxima carta passa pra quem estiver à esquerda.</p>
+        </li>
+      </ol>
+    </section>
 
-      <div class="momentos" role="group" aria-label="Filtrar coleções por momento">
-        <button class="momento" type="button" data-momento="todos" aria-pressed="true">Todos</button>
-        <button class="momento" type="button" data-momento="praia" aria-pressed="false">Praia</button>
-        <button class="momento" type="button" data-momento="bar" aria-pressed="false">Saideira</button>
-        <button class="momento" type="button" data-momento="junho" aria-pressed="false">Junho</button>
-        <button class="momento" type="button" data-momento="estrada" aria-pressed="false">Estrada</button>
-        <button class="momento" type="button" data-momento="reveillon" aria-pressed="false">Réveillon</button>
-        <button class="momento" type="button" data-momento="casa" aria-pressed="false">Domingo em casa</button>
-      </div>
-
-      <div class="colecoes">
-        <article class="produto" data-momentos="praia">
-          <div class="produto__arte" style="--fundo: var(--petroleo); --tinta: var(--areia)">
-            <div class="produto__listras" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-            <div class="produto__padrao padrao--calcadao" aria-hidden="true"></div>
-            <span class="produto__marca">VARANDA · CARTAS</span>
-            <h3 class="produto__nome">Papo de Areia</h3>
+    <section id="cartas" class="cartas-secao tecido-baia">
+      <div class="container secao">
+        <div class="secao__topo">
+          <p class="kicker">Espia algumas cartas</p>
+          <h2 class="titulo-secao">Quatro tipos de causo.</h2>
+        </div>
+        <div class="sorteio">
+          <article class="carta" id="carta" aria-live="polite">
+            <div class="carta__topo"><span id="carta-categoria">ENGRAÇADA</span><span>CORPORATIVO</span></div>
+            <p class="carta__texto" id="carta-texto">Conte da reunião que podia ter sido um e-mail.</p>
+            <div class="carta__rodape">VARANDA · JOGO DE CONVERSA</div>
+          </article>
+          <div class="sorteio__lado">
+            <p>As cartas vêm em quatro cores: <strong>engraçada</strong>, <strong>raivosa</strong>, <strong>esdrúxula</strong> e <strong>inusitada</strong>. Dá pra jogar com todas misturadas ou escolher o clima da noite.</p>
+            <button class="botao botao--ambar" type="button" id="tirar-carta">Tirar outra carta</button>
           </div>
-          <div class="produto__info">
-            <p class="produto__linha">LINHA CALÇADÃO</p>
-            <p>Perguntas e desafios pra roda de praia, entre o mate e o biscoito.</p>
-            <div class="produto__compra"><span class="produto__preco">R$ [PREÇO]</span><a class="botao botao--escuro" href="#lista">Quero</a></div>
-          </div>
-        </article>
-
-        <article class="produto" data-momentos="bar casa">
-          <div class="produto__arte" style="--fundo: var(--areia); --tinta: var(--abissal)">
-            <div class="produto__listras" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-            <div class="produto__padrao padrao--boteco" aria-hidden="true"></div>
-            <span class="produto__marca">VARANDA · CARTAS</span>
-            <h3 class="produto__nome">Saideira</h3>
-          </div>
-          <div class="produto__info">
-            <p class="produto__linha">LINHA BOTECO</p>
-            <p>O jogo da última rodada. Proibido falar de política, vale prenda.</p>
-            <div class="produto__compra"><span class="produto__preco">R$ [PREÇO]</span><a class="botao botao--escuro" href="#lista">Quero</a></div>
-          </div>
-        </article>
-
-        <article class="produto" data-momentos="junho">
-          <div class="produto__arte" style="--fundo: var(--abissal); --tinta: var(--areia)">
-            <div class="produto__listras" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-            <div class="produto__padrao padrao--arraia" aria-hidden="true"></div>
-            <span class="produto__marca">VARANDA · CARTAS</span>
-            <h3 class="produto__nome">Arraiá da Firma</h3>
-          </div>
-          <div class="produto__info">
-            <p class="produto__linha">LINHA ARRAIÁ</p>
-            <p>Correio elegante, quadrilha e "olha a cobra" virando regra de jogo.</p>
-            <div class="produto__compra"><span class="produto__preco">R$ [PREÇO]</span><a class="botao botao--escuro" href="#lista">Quero</a></div>
-          </div>
-        </article>
-
-        <article class="produto" data-momentos="casa">
-          <div class="produto__arte" style="--fundo: var(--tijolo); --tinta: var(--areia)">
-            <div class="produto__listras" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-            <div class="produto__padrao padrao--chita" aria-hidden="true"></div>
-            <span class="produto__marca">VARANDA · QUEBRA-CABEÇA</span>
-            <h3 class="produto__nome">Florzinha</h3>
-          </div>
-          <div class="produto__info">
-            <p class="produto__linha">LINHA CHITA</p>
-            <p>1000 peças de estampa de chita. Difícil igual achar a ponta do novelo.</p>
-            <div class="produto__compra"><span class="produto__preco">R$ [PREÇO]</span><a class="botao botao--escuro" href="#lista">Quero</a></div>
-          </div>
-        </article>
-
-        <article class="produto" data-momentos="estrada praia">
-          <div class="produto__arte" style="--fundo: var(--ambar); --tinta: var(--abissal)">
-            <div class="produto__listras" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-            <div class="produto__padrao padrao--estrada" aria-hidden="true"></div>
-            <span class="produto__marca">VARANDA · CARTAS</span>
-            <h3 class="produto__nome">Banco de Trás</h3>
-          </div>
-          <div class="produto__info">
-            <p class="produto__linha">LINHA ESTRADA</p>
-            <p>Pra descer a serra até a praia sem ninguém perguntar se já chegou.</p>
-            <div class="produto__compra"><span class="produto__preco">R$ [PREÇO]</span><a class="botao botao--escuro" href="#lista">Quero</a></div>
-          </div>
-        </article>
-
-        <article class="produto" data-momentos="reveillon">
-          <div class="produto__arte" style="--fundo: var(--papel); --tinta: var(--abissal)">
-            <div class="produto__listras" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-            <div class="produto__padrao padrao--fitinhas" aria-hidden="true"></div>
-            <span class="produto__marca">VARANDA · CARTAS</span>
-            <h3 class="produto__nome">Três Pedidos</h3>
-          </div>
-          <div class="produto__info">
-            <p class="produto__linha">LINHA FITINHAS</p>
-            <p>Perguntas de conversa pra virada do ano, um nó pra cada resposta sincera.</p>
-            <div class="produto__compra"><span class="produto__preco">R$ [PREÇO]</span><a class="botao botao--escuro" href="#lista">Quero</a></div>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <section id="presente" class="presente reticula">
-      <div class="container secao">
-        <div class="secao__topo">
+    <section class="container secao">
+      <div class="secao__topo">
+        <p class="kicker">Na caixa</p>
+        <h2 class="titulo-secao">Um monitor que vira enfeite de mesa.</h2>
+        <p>A caixa é um cubo inspirado nos computadores de tubo e nas baias de escritório dos anos 90. Depois do jogo, ela fica na mesa de trabalho.</p>
+      </div>
+      <ul class="itens">
+        <li class="item"><h3>[Nº] cartas</h3><p>Situações em quatro categorias, pra contar em dupla ou em grupo.</p></li>
+        <li class="item"><h3>Caixa-monitor</h3><p>Um cubo com tela, teclado no topo e laterais de divisória de baia.</p></li>
+        <li class="item"><h3>Adesivos de presente</h3><p>Uma cartela pra colar no notebook, na garrafinha ou na baia do colega.</p></li>
+      </ul>
+    </section>
+
+    <section id="presente" class="presente">
+      <div class="container secao presente__grade">
+        <div>
           <p class="kicker">Pra dar de presente</p>
-          <h2 class="titulo-secao">O presente que a pessoa compra pra ela também.</h2>
+          <h2 class="titulo-secao">O amigo secreto da firma resolvido.</h2>
+          <p>Serve pro colega de baia, pro time inteiro e pra quem acabou de pedir as contas. E quem ganha geralmente quer outro pra levar pra casa.</p>
         </div>
-        <div class="cartoes">
-          <div class="cartao">
-            <div class="cartao__selo carimbo" style="background: var(--ambar)" aria-hidden="true"></div>
-            <h3>A caixa vira enfeite</h3>
-            <p>Cada caixa foi pensada pra ficar à mostra na estante, como bibelô de casa de vó, só que bonito.</p>
-          </div>
-          <div class="cartao">
-            <div class="cartao__selo carimbo" style="background: var(--menta)" aria-hidden="true"></div>
-            <h3>Coleção que cresce</h3>
-            <p>Uma linha por momento brasileiro. Juntas, formam uma família na prateleira.</p>
-          </div>
-          <div class="cartao">
-            <div class="cartao__selo carimbo" style="background: var(--ferrugem)" aria-hidden="true"></div>
-            <h3>Mimo em todo pedido</h3>
-            <p>Adesivos lindos de presente, sem custo extra. Porque quem ganha também merece ganhar.</p>
-          </div>
+        <div>
+          <div class="etiqueta"><strong>Para: o colega de baia</strong>De: alguém que também sobreviveu àquela reunião.<br>Obs.: não contar pro RH.</div>
         </div>
       </div>
     </section>
@@ -202,7 +160,7 @@
         <div class="brinde brinde--1">
           <p class="brinde__regra">TODO PEDIDO</p>
           <h3>Cartela de adesivos</h3>
-          <p>Um adesivo da linha que você levou, pra colecionar.</p>
+          <p>Pra colar na baia e colecionar.</p>
         </div>
         <div class="brinde brinde--2">
           <p class="brinde__regra">ACIMA DE R$ [VALOR]</p>
@@ -212,7 +170,7 @@
         <div class="brinde brinde--3">
           <p class="brinde__regra">ACIMA DE R$ 300</p>
           <h3>Boné da casa</h3>
-          <p>Listrado, claro. Pra usar no próximo fim de tarde.</p>
+          <p>Listrado, claro. Pra usar no próximo happy hour.</p>
         </div>
       </div>
     </section>
@@ -220,8 +178,8 @@
     <section id="lista" class="lista">
       <div class="lista__sol" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
       <div class="container lista__conteudo">
-        <h2 class="titulo-secao">Guarda um lugar pra gente?</h2>
-        <p>Entra na lista e fica sabendo primeiro quando a primeira coleção chegar. Quem entrar agora ganha um adesivo extra.</p>
+        <h2 class="titulo-secao">Bate o ponto na lista de espera.</h2>
+        <p>O Corporativo está saindo do forno. Deixa seu e-mail e fica sabendo primeiro quando a pré-venda abrir. Quem entrar agora ganha um adesivo extra.</p>
         <form class="formulario" id="form-lista" novalidate>
           <label>Seu e-mail
             <input type="email" name="email" placeholder="voce@email.com" autocomplete="email" required>
