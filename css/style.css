@@ -228,14 +228,9 @@ a:hover { color: var(--abissal); }
 .sobre { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: start; }
 .sobre__texto { display: flex; flex-direction: column; gap: 16px; font-size: 19px; }
 .sobre__texto p { margin: 0; }
-.tipos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding: 0; margin: 0; list-style: none; }
-.tipo { padding: 18px; border: 3px solid var(--abissal); border-radius: 16px; display: flex; flex-direction: column; gap: 4px; }
-.tipo strong { font-family: var(--titulo); font-weight: 400; font-size: 24px; }
-.tipo span { font-size: 15px; line-height: 1.4; }
-.tipo--1 { background: #F2D16B; }
-.tipo--2 { background: #F7B7A3; }
-.tipo--3 { background: var(--menta); }
-.tipo--4 { background: var(--branco-papel); }
+.tom { background: var(--areia); border: 3px solid var(--abissal); border-radius: var(--raio); padding: 28px; display: flex; flex-direction: column; gap: 14px; font-size: 19px; box-shadow: 8px 10px 0 var(--abissal); }
+.tom p { margin: 0; }
+.tom strong { font-family: var(--titulo); font-weight: 400; color: var(--ferrugem); }
 
 /* Brindes */
 .brindes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); border: 3px solid var(--abissal); border-radius: var(--raio); overflow: hidden; }
@@ -343,7 +338,6 @@ a.jogo:hover { color: var(--abissal); transform: translateY(-4px); box-shadow: 8
   .cena > .postit--a { left: 14px; top: 40px; }
   .cena > .postit--b { right: 14px; top: 44px; }
   .brinde + .brinde { border-left: none; border-top: 3px solid var(--abissal); }
-  .tipos { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
