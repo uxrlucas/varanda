@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Varanda · jogos para os momentos brasileiros</title>
+  <meta name="description" content="Jogos de cartas e quebra-cabeças com cara de fim de tarde dos anos 70. Feitos para a praia, a saideira, o arraiá e a viagem.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Outfit:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Filtro de textura de carimbo, usado pela classe .carimbo -->
+  <svg aria-hidden="true" width="0" height="0" style="position: absolute">
+    <filter id="carimbo">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="ruido"></feTurbulence>
+      <feColorMatrix in="ruido" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.3 1.55" result="mascara"></feColorMatrix>
+      <feComposite in="SourceGraphic" in2="mascara" operator="in"></feComposite>
+    </filter>
+  </svg>
+
+  <div class="aviso">ADESIVOS DE PRESENTE EM TODO PEDIDO · BONÉ GRÁTIS ACIMA DE R$ 300</div>
+
+  <header class="container cabecalho">
+    <a class="logo" href="#topo">Varanda</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#colecoes">Coleções</a>
+      <a href="#presente">Presentes</a>
+      <a href="#brindes">Brindes</a>
+      <a class="botao botao--quente" href="#lista">Lista de espera</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="topo" class="container abertura">
+      <div class="abertura__texto">
+        <p class="kicker">Jogos para os momentos brasileiros</p>
+        <h1>Puxa uma cadeira.</h1>
+        <p>Jogos de cartas e quebra-cabeças com cara de fim de tarde dos anos 70. Feitos para a praia, a saideira, o arraiá e a viagem. E bonitos o bastante para ficar na estante depois.</p>
+        <div class="acoes">
+          <a class="botao botao--escuro" href="#colecoes">Ver coleções</a>
+          <a class="botao botao--contorno" href="#presente">Montar um presente</a>
+        </div>
+      </div>
+
+      <div class="cena" aria-hidden="true">
+        <div class="cena__sol"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="cena__textura reticula-clara"></div>
+        <div class="cena__mar"></div>
+        <div class="cena__calcadao"></div>
+        <div class="caixinha caixinha--areia">
+          <div class="caixinha__listras"><span></span><span></span><span></span></div>
+          <div class="caixinha__nome">Papo de<br>Areia</div>
+        </div>
+        <div class="caixinha caixinha--menta">
+          <div class="cena__textura reticula"></div>
+          <div class="caixinha__nome">Saideira</div>
+          <div class="caixinha__copo"></div>
+        </div>
+        <div class="selo carimbo">FEITO<br>COM<br>CARINHO</div>
+      </div>
+    </section>
+
+    <div class="listras" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+
+    <section id="colecoes" class="container secao">
+      <div class="secao__topo">
+        <p class="kicker">Coleções</p>
+        <h2 class="titulo-secao">Pra qual momento?</h2>
+      </div>
+
+      <div class="momentos" role="group" aria-label="Filtrar coleções por momento">
+        <button class="momento" type="button" data-momento="todos" aria-pressed="true">Todos</button>
+        <button class="momento" type="button" data-momento="praia" aria-pressed="false">Praia</button>
+        <button class="momento" type="button" data-momento="bar" aria-pressed="false">Saideira</button>
+        <button class="momento" type="button" data-momento="junho" aria-pressed="false">Junho</button>
+        <button class="momento" type="button" data-momento="estrada" aria-pressed="false">Estrada</button>
+        <button class="momento" type="button" data-momento="reveillon" aria-pressed="false">Réveillon</button>
+        <button class="momento" type="button" data-momento="casa" aria-pressed="false">Domingo em casa</button>
+      </div>
+
+      <div class="colecoes">
+        <article class="produto" data-momentos="praia">
+          <div class="produto__arte" style="--fundo: var(--petroleo); --tinta: var(--areia)">
+            <div class="produto__listras" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="produto__padrao padrao--calcadao" aria-hidden="true"></div>
+            <span class="produto__marca">VARANDA · CARTAS</span>
+            <h3 class="produto__nome">Papo de Areia</h3>
+          </div>
+          <div class="produto__info">
+            <p class="produto__linha">LINHA CALÇADÃO</p>
+            <p>Perguntas e desafios pra roda de praia, entre o mate e o biscoito.</p>
+            <div class="produto__compra"><span class="produto__preco">R$ [PREÇO]</span><a class="botao botao--escuro" href="#lista">Quero</a></div>
+          </div>
+        </article>
+
+        <article class="produto" data-momentos="bar casa">
+          <div class="produto__arte" style="--fundo: var(--areia); --tinta: var(--abissal)">
+            <div class="produto__listras" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="produto__padrao padrao--boteco" aria-hidden="true"></div>
+            <span class="produto__marca">VARANDA · CARTAS</span>
+            <h3 class="produto__nome">Saideira</h3>
+          </div>
+          <div class="produto__info">
+            <p class="produto__linha">LINHA BOTECO</p>
+            <p>O jogo da última rodada. Proibido falar de política, vale prenda.</p>
+            <div class="produto__compra"><span class="produto__preco">R$ [PREÇO]</span><a class="botao botao--escuro" href="#lista">Quero</a></div>
+          </div>
+        </article>
+
+        <article class="produto" data-momentos="junho">
+          <div class="produto__arte" style="--fundo: var(--abissal); --tinta: var(--areia)">
+            <div class="produto__listras" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="produto__padrao padrao--arraia" aria-hidden="true"></div>
+            <span class="produto__marca">VARANDA · CARTAS</span>
+            <h3 class="produto__nome">Arraiá da Firma</h3>
+          </div>
+          <div class="produto__info">
+            <p class="produto__linha">LINHA ARRAIÁ</p>
+            <p>Correio elegante, quadrilha e "olha a cobra" virando regra de jogo.</p>
+            <div class="produto__compra"><span class="produto__preco">R$ [PREÇO]</span><a class="botao botao--escuro" href="#lista">Quero</a></div>
+          </div>
+        </article>
+
+        <article class="produto" data-momentos="casa">
+          <div class="produto__arte" style="--fundo: var(--tijolo); --tinta: var(--areia)">
+            <div class="produto__listras" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="produto__padrao padrao--chita" aria-hidden="true"></div>
+            <span class="produto__marca">VARANDA · QUEBRA-CABEÇA</span>
+            <h3 class="produto__nome">Florzinha</h3>
+          </div>
+          <div class="produto__info">
+            <p class="produto__linha">LINHA CHITA</p>
+            <p>1000 peças de estampa de chita. Difícil igual achar a ponta do novelo.</p>
+            <div class="produto__compra"><span class="produto__preco">R$ [PREÇO]</span><a class="botao botao--escuro" href="#lista">Quero</a></div>
+          </div>
+        </article>
+
+        <article class="produto" data-momentos="estrada praia">
+          <div class="produto__arte" style="--fundo: var(--ambar); --tinta: var(--abissal)">
+            <div class="produto__listras" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="produto__padrao padrao--estrada" aria-hidden="true"></div>
+            <span class="produto__marca">VARANDA · CARTAS</span>
+            <h3 class="produto__nome">Banco de Trás</h3>
+          </div>
+          <div class="produto__info">
+            <p class="produto__linha">LINHA ESTRADA</p>
+            <p>Pra descer a serra até a praia sem ninguém perguntar se já chegou.</p>
+            <div class="produto__compra"><span class="produto__preco">R$ [PREÇO]</span><a class="botao botao--escuro" href="#lista">Quero</a></div>
+          </div>
+        </article>
+
+        <article class="produto" data-momentos="reveillon">
+          <div class="produto__arte" style="--fundo: var(--papel); --tinta: var(--abissal)">
+            <div class="produto__listras" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="produto__padrao padrao--fitinhas" aria-hidden="true"></div>
+            <span class="produto__marca">VARANDA · CARTAS</span>
+            <h3 class="produto__nome">Três Pedidos</h3>
+          </div>
+          <div class="produto__info">
+            <p class="produto__linha">LINHA FITINHAS</p>
+            <p>Perguntas de conversa pra virada do ano, um nó pra cada resposta sincera.</p>
+            <div class="produto__compra"><span class="produto__preco">R$ [PREÇO]</span><a class="botao botao--escuro" href="#lista">Quero</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="presente" class="presente reticula">
+      <div class="container secao">
+        <div class="secao__topo">
+          <p class="kicker">Pra dar de presente</p>
+          <h2 class="titulo-secao">O presente que a pessoa compra pra ela também.</h2>
+        </div>
+        <div class="cartoes">
+          <div class="cartao">
+            <div class="cartao__selo carimbo" style="background: var(--ambar)" aria-hidden="true"></div>
+            <h3>A caixa vira enfeite</h3>
+            <p>Cada caixa foi pensada pra ficar à mostra na estante, como bibelô de casa de vó, só que bonito.</p>
+          </div>
+          <div class="cartao">
+            <div class="cartao__selo carimbo" style="background: var(--menta)" aria-hidden="true"></div>
+            <h3>Coleção que cresce</h3>
+            <p>Uma linha por momento brasileiro. Juntas, formam uma família na prateleira.</p>
+          </div>
+          <div class="cartao">
+            <div class="cartao__selo carimbo" style="background: var(--ferrugem)" aria-hidden="true"></div>
+            <h3>Mimo em todo pedido</h3>
+            <p>Adesivos lindos de presente, sem custo extra. Porque quem ganha também merece ganhar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="brindes" class="container secao">
+      <div class="secao__topo">
+        <p class="kicker">Brindes da Varanda</p>
+        <h2 class="titulo-secao">Quanto mais varanda, mais mimo.</h2>
+      </div>
+      <div class="brindes">
+        <div class="brinde brinde--1">
+          <p class="brinde__regra">TODO PEDIDO</p>
+          <h3>Cartela de adesivos</h3>
+          <p>Um adesivo da linha que você levou, pra colecionar.</p>
+        </div>
+        <div class="brinde brinde--2">
+          <p class="brinde__regra">ACIMA DE R$ [VALOR]</p>
+          <h3>Chaveiro Varanda</h3>
+          <p>Pra levar a varanda no bolso.</p>
+        </div>
+        <div class="brinde brinde--3">
+          <p class="brinde__regra">ACIMA DE R$ 300</p>
+          <h3>Boné da casa</h3>
+          <p>Listrado, claro. Pra usar no próximo fim de tarde.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="lista" class="lista">
+      <div class="lista__sol" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="container lista__conteudo">
+        <h2 class="titulo-secao">Guarda um lugar pra gente?</h2>
+        <p>Entra na lista e fica sabendo primeiro quando a primeira coleção chegar. Quem entrar agora ganha um adesivo extra.</p>
+        <form class="formulario" id="form-lista" novalidate>
+          <label>Seu e-mail
+            <input type="email" name="email" placeholder="voce@email.com" autocomplete="email" required>
+          </label>
+          <button type="submit">Me avisa</button>
+        </form>
+        <p class="formulario__retorno" id="retorno" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container rodape">
+    <a class="logo" href="#topo">Varanda</a>
+    <p>Feito no Brasil, com carinho · Instagram [@PERFIL]</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
