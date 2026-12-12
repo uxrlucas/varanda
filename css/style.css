@@ -115,6 +115,7 @@ a:hover { color: var(--abissal); }
 .arte { position: absolute; inset: 0; }
 .arte__topo { position: absolute; left: 14px; right: 14px; top: 14px; z-index: 2; display: flex; flex-direction: column; gap: 2px; }
 .arte__marca { font-family: var(--mono); font-size: 9px; letter-spacing: .14em; color: var(--areia); }
+.arte__titulo small { display: block; font-size: 15px; color: var(--ambar); margin-bottom: 2px; letter-spacing: .04em; }
 .arte__titulo { font-family: var(--titulo); font-size: 28px; line-height: 1; color: var(--areia); text-shadow: 3px 3px 0 var(--abissal); }
 .arte__slogan { font-family: var(--titulo); font-size: 12px; line-height: 1.2; color: var(--ambar); text-shadow: 1px 1px 0 var(--abissal); }
 .arte .postit { width: 52px; min-height: 52px; padding: 5px; font-size: 7px; box-shadow: 2px 2px 0 rgba(0, 18, 25, .35); }
@@ -173,6 +174,7 @@ a:hover { color: var(--abissal); }
 .lateral { position: absolute; left: 0; right: 0; top: 0; bottom: 36px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 14px; padding: 14px 0 14px; overflow: hidden; }
 .lateral__nome, .lateral__info { writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; line-height: 1; white-space: nowrap; }
 .lateral__nome { font-family: var(--titulo); font-size: 27px; }
+.lateral__nome--duas { font-size: 24px; line-height: 1.05; }
 .face--dir .lateral__nome { color: var(--areia); text-shadow: 2px 2px 0 var(--turquesa); }
 .lateral__info { font-family: var(--mono); font-size: 8px; letter-spacing: .12em; margin-top: auto; }
 .face--dir .lateral__info { color: var(--areia); }
@@ -216,17 +218,9 @@ a:hover { color: var(--abissal); }
 .arte__mesa-papel { position: absolute; left: 50px; top: 8px; width: 34px; height: 22px; background: var(--branco-papel); border: 1.5px solid var(--abissal); transform: rotate(-8deg); }
 .arte__mesa-papel--2 { left: 54px; top: 5px; transform: rotate(4deg); background-image: repeating-linear-gradient(0deg, transparent 0 4px, rgba(0, 18, 25, .3) 4px 5px); }
 
-/* Luminária pendurada no teto, apontada pro PC */
-.pendente { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
-.pendente__haste { position: absolute; top: 0; width: 3px; height: 136px; background: #9EA39C; border-left: 1px solid #6E736C; }
-.pendente__haste--e { left: 88px; }
-.pendente__haste--d { right: 88px; }
-.pendente .lampada { top: 134px; width: 116px; margin-left: -58px; height: 18px; background: #8E938C; z-index: 2; }
-.pendente__luz { position: absolute; left: 50%; top: 152px; width: 140px; height: 26px; margin-left: -70px; background: linear-gradient(rgba(248, 251, 244, .55), rgba(248, 251, 244, 0)); clip-path: polygon(14% 0, 86% 0, 100% 100%, 0 100%); }
-
 /* Selo 18+ estrelado e bandeira nas laterais */
 .selo18 { width: 52px; height: 52px; flex: 0 0 auto; }
-.bandeira { width: 46px; height: 32px; flex: 0 0 auto; }
+.bandeira { width: 46px; height: 32px; flex: 0 0 auto; transform: rotate(-90deg); margin: 7px 0; }
 
 /* Seções */
 .secao { padding-top: 88px; padding-bottom: 88px; display: flex; flex-direction: column; gap: 32px; }
