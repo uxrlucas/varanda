@@ -3,8 +3,8 @@ const palco = document.getElementById('palco');
 const caixa = document.getElementById('caixa');
 const reduzMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-let rotX = -14;
-let rotY = -28;
+let rotX = -8;
+let rotY = -24;
 let velY = 0;
 let velX = 0;
 let arrastando = false;
@@ -79,7 +79,7 @@ function animar() {
       // depois de ~3s parada, volta a girar devagar e endireita a inclinação
       if (parado > 180) {
         rotY += 0.25;
-        rotX += (-14 - rotX) * 0.02;
+        rotX += (-8 - rotX) * 0.02;
       }
     }
     aplicar();
