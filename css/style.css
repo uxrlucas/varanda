@@ -250,14 +250,18 @@ a:hover { color: var(--abissal); }
 .f.t, .f.b { left: 0; top: calc((var(--h) - var(--d)) / 2); width: var(--w); height: var(--d); }
 .f.t { transform: rotateX(90deg) translateZ(calc(var(--h) / 2)); background: var(--m-clara); }
 .f.b { transform: rotateX(-90deg) translateZ(calc(var(--h) / 2)); background: var(--m-escura); }
-/* palhinha no assento e no encosto */
+/* palhinha no assento e no encosto: furinhos com fios cruzados, como a trama de cadeira de vó */
 .assento .f.t, .encosto .f.fr, .encosto .f.bk {
-  background-color: #E9C98B;
+  background-color: #E8C47E;
   background-image:
-    repeating-linear-gradient(45deg, rgba(138, 71, 18, .55) 0 2px, transparent 2px 9px),
-    repeating-linear-gradient(-45deg, rgba(138, 71, 18, .55) 0 2px, transparent 2px 9px),
-    repeating-linear-gradient(0deg, rgba(138, 71, 18, .35) 0 2px, transparent 2px 9px);
-  box-shadow: inset 0 0 0 7px var(--m);
+    radial-gradient(circle, #4A2408 0 4.4px, transparent 5px),
+    repeating-linear-gradient(45deg, transparent 0 5px, rgba(160, 106, 36, .9) 5px 8px, transparent 8px 16px),
+    repeating-linear-gradient(-45deg, transparent 0 5px, rgba(160, 106, 36, .9) 5px 8px, transparent 8px 16px),
+    repeating-linear-gradient(0deg, #F6DDA8 0 3px, transparent 3px 16px),
+    repeating-linear-gradient(90deg, #F6DDA8 0 3px, transparent 3px 16px);
+  background-size: 16px 16px, auto, auto, auto, auto;
+  background-position: 8px 8px, 0 0, 0 0, 0 0, 0 0;
+  box-shadow: inset 0 0 0 9px var(--m), inset 0 0 0 11px #4A2408;
 }
 .sombra--cadeira { left: 8%; right: 8%; bottom: -26px; }
 
