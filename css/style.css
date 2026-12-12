@@ -123,41 +123,6 @@ a:hover { color: var(--abissal); }
 .secao__topo { display: flex; flex-direction: column; gap: 10px; max-width: 760px; }
 .secao__topo p:not(.kicker) { margin: 0; font-size: 19px; }
 
-/* Como joga */
-.passos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; padding: 0; margin: 0; list-style: none; counter-reset: passo; }
-.passo { background: var(--branco-papel); border: 3px solid var(--abissal); border-radius: var(--raio); padding: 28px; display: flex; flex-direction: column; gap: 10px; counter-increment: passo; }
-.passo::before { content: counter(passo); font-family: var(--titulo); font-size: 44px; line-height: 1; color: var(--ferrugem); }
-.passo h3 { margin: 0; font-family: var(--titulo); font-weight: 400; font-size: 26px; }
-.passo p { margin: 0; }
-
-/* Cartas */
-.cartas-secao { color: var(--areia); }
-.cartas-secao .kicker { color: var(--ambar); }
-.sorteio { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; }
-.carta { flex: 0 0 auto; width: 300px; height: 420px; max-width: 100%; background: var(--branco-papel); color: var(--abissal); border: 3px solid var(--abissal); border-radius: 18px; box-shadow: 10px 12px 0 rgba(0, 18, 25, .55); display: flex; flex-direction: column; overflow: hidden; transition: transform .25s; }
-.carta.virando { transform: rotate(-4deg) scale(.96); }
-.carta__topo { background: var(--abissal); color: var(--ambar); font-family: var(--tela); font-size: 22px; padding: 10px 16px; display: flex; gap: 12px; justify-content: space-between; }
-.carta__texto { flex: 1; padding: 24px; font-family: var(--titulo); font-size: 30px; line-height: 1.1; display: flex; align-items: center; }
-.carta__rodape { padding: 12px 16px; font-family: var(--mono); font-size: 11px; letter-spacing: .1em; border-top: 2px dashed var(--abissal); }
-.sorteio__lado { flex: 1 1 320px; display: flex; flex-direction: column; gap: 16px; }
-.sorteio__lado p { margin: 0; font-size: 19px; }
-.botao--ambar { background: var(--ambar); color: var(--abissal); border-color: var(--ambar); align-self: flex-start; }
-.botao--ambar:hover { background: var(--areia); border-color: var(--areia); color: var(--abissal); }
-
-/* Na caixa */
-.itens { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; padding: 0; margin: 0; list-style: none; }
-.item { border-top: 4px solid var(--abissal); padding-top: 16px; display: flex; flex-direction: column; gap: 6px; }
-.item h3 { margin: 0; font-family: var(--titulo); font-weight: 400; font-size: 24px; }
-.item p { margin: 0; }
-
-/* Presente */
-.presente { background: var(--ambar); }
-.presente__grade { flex-direction: row; flex-wrap: wrap; gap: 40px; align-items: center; }
-.presente__grade > div { flex: 1 1 380px; display: flex; flex-direction: column; gap: 16px; }
-.presente__grade p { margin: 0; font-size: 19px; }
-.etiqueta { background: var(--branco-papel); border: 3px solid var(--abissal); border-radius: 12px; padding: 24px; font-family: var(--mono); font-size: 15px; line-height: 1.7; box-shadow: 8px 10px 0 var(--abissal); transform: rotate(-2deg); max-width: 420px; }
-.etiqueta strong { font-family: var(--titulo); font-weight: 400; font-size: 24px; display: block; margin-bottom: 6px; }
-
 /* Brindes */
 .brindes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); border: 3px solid var(--abissal); border-radius: var(--raio); overflow: hidden; }
 .brinde { padding: 28px; display: flex; flex-direction: column; gap: 10px; }
@@ -205,5 +170,4 @@ a:hover { color: var(--abissal); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .cursor { animation: none; }
-  .carta { transition: none; }
 }

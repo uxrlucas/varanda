@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Corporativo · um jogo de conversa da Varanda</title>
-  <meta name="description" content="Corporativo: jogo de cartas de conversa e histórias da firma. Sem vencedor, só causo. Narre suas experiências mais arrombadas.">
+  <title>Varanda · Corporativo, em breve</title>
+  <meta name="description" content="Corporativo, o primeiro jogo da Varanda: um jogo de conversa sobre a vida na firma. Em breve.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Outfit:wght@400;600;700&family=Space+Mono:wght@400;700&family=VT323&display=swap" rel="stylesheet">
@@ -25,10 +25,8 @@
   <header class="container cabecalho">
     <a class="logo" href="#topo">Varanda</a>
     <nav class="menu" aria-label="Principal">
-      <a href="#como-joga">Como joga</a>
-      <a href="#cartas">Cartas</a>
-      <a href="#presente">Presente</a>
-      <a class="botao botao--quente" href="#lista">Quero o meu</a>
+      <a href="#brindes">Brindes</a>
+      <a class="botao botao--quente" href="#lista">Lista de espera</a>
     </nav>
   </header>
 
@@ -38,17 +36,12 @@
         <p class="kicker">Jogo nº 1 da Varanda</p>
         <h1>Corporativo</h1>
         <p class="produto-destaque__slogan">Narre suas experiências mais arrombadas.</p>
-        <p>Um jogo de cartas de conversa para contar as histórias da firma: as engraçadas, as de dar raiva, as esdrúxulas e as que ninguém acredita. Não tem vencedor. Tem causo.</p>
-        <ul class="ficha" aria-label="Ficha do jogo">
-          <li>2 OU MAIS PESSOAS</li>
-          <li>18+</li>
-          <li>SEM VENCEDOR</li>
-          <li>[Nº] CARTAS</li>
+        <p>Um jogo de conversa sobre a vida na firma. Ainda está saindo do forno.</p>
+        <ul class="ficha" aria-label="Situação do jogo">
+          <li>EM BREVE</li>
         </ul>
         <div class="compra">
-          <span class="preco">R$ [PREÇO]</span>
-          <a class="botao botao--escuro" href="#lista">Quero o meu</a>
-          <a class="botao botao--contorno" href="#como-joga">Como joga</a>
+          <a class="botao botao--escuro" href="#lista">Me avisa quando sair</a>
         </div>
       </div>
 
@@ -58,7 +51,7 @@
         <div class="postit postit--1">reunião às 17h50 de sexta</div>
         <div class="postit postit--2">conforme alinhado</div>
         <div class="postit postit--3">quem pegou meu iogurte?</div>
-        <div class="cena__selo carimbo">SEM<br>VENCEDOR<br>SÓ CAUSO</div>
+        <div class="cena__selo carimbo">EM<br>BREVE<br>NA FIRMA</div>
         <div class="cena__mesa"></div>
         <div class="cubo-palco">
           <div class="cubo">
@@ -82,74 +75,6 @@
     </section>
 
     <div class="listras" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-
-    <section id="como-joga" class="container secao">
-      <div class="secao__topo">
-        <p class="kicker">Como joga</p>
-        <h2 class="titulo-secao">Tira uma carta. Conta o causo.</h2>
-        <p>É um jogo de conversa: ninguém ganha, ninguém perde. Funciona em dupla, no happy hour ou na mesa inteira do amigo secreto da firma.</p>
-      </div>
-      <ol class="passos">
-        <li class="passo">
-          <h3>Tire uma carta</h3>
-          <p>Cada carta traz uma situação do trabalho: a reunião sem fim, o chefe que sumiu, o "conforme alinhado".</p>
-        </li>
-        <li class="passo">
-          <h3>Conte a sua história</h3>
-          <p>Quem tirou a carta conta a sua versão. Pode ser engraçada, raivosa, esdrúxula ou inusitada. Vale exagerar um pouquinho.</p>
-        </li>
-        <li class="passo">
-          <h3>Puxe a roda</h3>
-          <p>Quem se identificou comenta ou conta a sua. A próxima carta passa pra quem estiver à esquerda.</p>
-        </li>
-      </ol>
-    </section>
-
-    <section id="cartas" class="cartas-secao tecido-baia">
-      <div class="container secao">
-        <div class="secao__topo">
-          <p class="kicker">Espia algumas cartas</p>
-          <h2 class="titulo-secao">Quatro tipos de causo.</h2>
-        </div>
-        <div class="sorteio">
-          <article class="carta" id="carta" aria-live="polite">
-            <div class="carta__topo"><span id="carta-categoria">ENGRAÇADA</span><span>CORPORATIVO</span></div>
-            <p class="carta__texto" id="carta-texto">Conte da reunião que podia ter sido um e-mail.</p>
-            <div class="carta__rodape">VARANDA · JOGO DE CONVERSA</div>
-          </article>
-          <div class="sorteio__lado">
-            <p>As cartas vêm em quatro cores: <strong>engraçada</strong>, <strong>raivosa</strong>, <strong>esdrúxula</strong> e <strong>inusitada</strong>. Dá pra jogar com todas misturadas ou escolher o clima da noite.</p>
-            <button class="botao botao--ambar" type="button" id="tirar-carta">Tirar outra carta</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="container secao">
-      <div class="secao__topo">
-        <p class="kicker">Na caixa</p>
-        <h2 class="titulo-secao">Um monitor que vira enfeite de mesa.</h2>
-        <p>A caixa é um cubo inspirado nos computadores de tubo e nas baias de escritório dos anos 90. Depois do jogo, ela fica na mesa de trabalho.</p>
-      </div>
-      <ul class="itens">
-        <li class="item"><h3>[Nº] cartas</h3><p>Situações em quatro categorias, pra contar em dupla ou em grupo.</p></li>
-        <li class="item"><h3>Caixa-monitor</h3><p>Um cubo com tela, teclado no topo e laterais de divisória de baia.</p></li>
-        <li class="item"><h3>Adesivos de presente</h3><p>Uma cartela pra colar no notebook, na garrafinha ou na baia do colega.</p></li>
-      </ul>
-    </section>
-
-    <section id="presente" class="presente">
-      <div class="container secao presente__grade">
-        <div>
-          <p class="kicker">Pra dar de presente</p>
-          <h2 class="titulo-secao">O amigo secreto da firma resolvido.</h2>
-          <p>Serve pro colega de baia, pro time inteiro e pra quem acabou de pedir as contas. E quem ganha geralmente quer outro pra levar pra casa.</p>
-        </div>
-        <div>
-          <div class="etiqueta"><strong>Para: o colega de baia</strong>De: alguém que também sobreviveu àquela reunião.<br>Obs.: não contar pro RH.</div>
-        </div>
-      </div>
-    </section>
 
     <section id="brindes" class="container secao">
       <div class="secao__topo">
