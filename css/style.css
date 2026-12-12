@@ -115,7 +115,7 @@ a:hover { color: var(--abissal); }
 .arte { position: absolute; inset: 0; }
 .arte__topo { position: absolute; left: 14px; right: 14px; top: 14px; z-index: 2; display: flex; flex-direction: column; gap: 2px; }
 .arte__marca { font-family: var(--mono); font-size: 9px; letter-spacing: .14em; color: var(--areia); }
-.arte__titulo small { display: block; font-size: 24px; color: inherit; }
+.arte__titulo small { display: block; font-size: 24px; color: var(--areia); }
 .arte__titulo { font-family: var(--titulo); font-size: 28px; line-height: .95; color: var(--areia); text-shadow: 3px 3px 0 var(--turquesa); text-transform: uppercase; }
 .arte__slogan { font-family: var(--titulo); font-size: 12px; line-height: 1.2; color: var(--ambar); text-shadow: 1px 1px 0 var(--abissal); }
 .arte .postit { width: 52px; min-height: 52px; padding: 5px; font-size: 7px; box-shadow: 2px 2px 0 rgba(0, 18, 25, .35); }
@@ -181,9 +181,9 @@ a:hover { color: var(--abissal); }
 
 /* Verso */
 .verso { position: absolute; left: 0; right: 0; top: 0; bottom: 36px; padding: 16px 18px 10px; display: flex; flex-direction: column; gap: 7px; }
-.verso__titulo { font-family: var(--titulo); font-size: 22px; line-height: 1; margin: 0; text-transform: uppercase; text-shadow: 2px 2px 0 var(--turquesa); }
+.verso__titulo { font-family: var(--titulo); font-size: 20px; line-height: 1; margin: 0; text-transform: uppercase; text-shadow: 2px 2px 0 var(--turquesa); }
 .verso__texto { font-size: 11px; line-height: 1.4; margin: 0; }
-.verso__frase { font-family: var(--titulo); font-size: 14px; line-height: 1.15; color: var(--ferrugem); margin: 0; }
+.verso__frase { font-family: var(--titulo); font-size: 12.5px; line-height: 1.15; color: var(--ferrugem); margin: 0; }
 .verso__ficha { font-family: var(--mono); font-size: 9.5px; line-height: 1.5; margin: 0; padding: 6px 8px; border: 2px solid var(--abissal); background: var(--branco-papel); }
 .verso__rodape { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; gap: 8px; }
 .verso__marca { font-family: var(--titulo); font-size: 18px; text-shadow: 2px 1px 0 var(--ambar); }
@@ -197,7 +197,7 @@ a:hover { color: var(--abissal); }
   radial-gradient(rgba(0, 18, 25, .07) .8px, transparent 1.2px),
   linear-gradient(225deg, rgba(0, 18, 25, .18) 0, transparent 14px);
   background-size: auto, 3px 3px, auto; font-weight: 400; }
-.postit::before { content: ""; position: absolute; left: 50%; top: -7px; width: 34px; height: 12px; margin-left: -17px; background: rgba(233, 216, 166, .7); transform: rotate(-3deg); }
+.postit::before { content: ""; position: absolute; left: 50%; top: -7px; width: 36px; height: 13px; margin-left: -18px; background: rgba(255, 255, 255, .82); border: 1px solid rgba(0, 18, 25, .28); box-shadow: 0 1px 2px rgba(0, 18, 25, .25); transform: rotate(-3deg); }
 .postit--a { font-family: 'Caveat', cursive; font-weight: 600; font-size: 19px; line-height: 1; }
 .postit--b { font-family: 'Permanent Marker', cursive; font-size: 13px; line-height: 1.15; }
 .postit--c { font-family: 'Gochi Hand', cursive; font-size: 16px; line-height: 1.05; }
@@ -353,11 +353,11 @@ a.jogo:hover { color: var(--abissal); transform: translateY(-4px); box-shadow: 8
 
 /* Post-its no verso da caixa */
 .verso__postits { display: flex; gap: 8px; justify-content: center; padding: 6px 0 2px; }
-.verso .postit { position: relative; width: 64px; min-height: 60px; padding: 6px; font-size: 11px; box-shadow: 2px 2px 0 rgba(0, 18, 25, .35); }
-.verso .postit::before { width: 22px; height: 8px; margin-left: -11px; top: -5px; }
-.verso .postit--a { background: var(--ambar); transform: rotate(-5deg); font-size: 14px; }
-.verso .postit--b { background: var(--menta); transform: rotate(3deg); font-size: 9px; }
-.verso .postit--c { background: #F7B7A3; transform: rotate(-2deg); font-size: 11.5px; }
+.verso .postit { position: relative; width: 64px; min-height: 60px; padding: 6px 5px; font-size: 11px; box-shadow: 2px 2px 0 rgba(0, 18, 25, .35); overflow-wrap: break-word; hyphens: manual; display: flex; align-items: center; }
+.verso .postit::before { width: 24px; height: 9px; margin-left: -12px; top: -5px; }
+.verso .postit--a { background: var(--ambar); transform: rotate(-5deg); font-size: 12.5px; }
+.verso .postit--b { background: var(--menta); transform: rotate(3deg); font-size: 8px; }
+.verso .postit--c { background: #F7B7A3; transform: rotate(-2deg); font-size: 10px; }
 
 /* O nome do jogo é logo: sempre em caixa alta */
 .jogo__nome { text-transform: uppercase; text-shadow: 2px 2px 0 var(--turquesa); }
