@@ -105,7 +105,7 @@ a:hover { color: var(--abissal); }
 .face--frente { transform: translateZ(calc(var(--p) / 2)); }
 .face--tras { transform: rotateY(180deg) translateZ(calc(var(--p) / 2)); background: var(--areia); padding: 20px; display: flex; flex-direction: column; gap: 10px; }
 .face--dir, .face--esq { top: 0; left: calc((var(--l) - var(--p)) / 2); width: var(--p); height: var(--a); }
-.face--dir { transform: rotateY(90deg) translateZ(calc(var(--l) / 2)); background: var(--abissal); }
+.face--dir { transform: rotateY(90deg) translateZ(calc(var(--l) / 2)); background: var(--areia); }
 .face--esq { transform: rotateY(-90deg) translateZ(calc(var(--l) / 2)); background: var(--areia); }
 .face--topo, .face--base { left: 0; top: calc((var(--a) - var(--p)) / 2); width: var(--l); height: var(--p); }
 .face--topo { transform: rotateX(90deg) translateZ(calc(var(--a) / 2)); background: var(--ambar); display: flex; align-items: center; justify-content: center; }
@@ -174,14 +174,13 @@ a:hover { color: var(--abissal); }
 .lateral { position: absolute; left: 0; right: 0; top: 0; bottom: 36px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 14px; padding: 14px 0 14px; overflow: hidden; }
 .lateral__nome, .lateral__info { writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; line-height: 1; white-space: nowrap; }
 .lateral__nome { font-family: var(--titulo); font-size: 27px; }
-.lateral__nome--duas { font-size: 24px; line-height: 1.05; }
-.face--dir .lateral__nome { color: var(--areia); text-shadow: 2px 2px 0 var(--turquesa); }
+.lateral__nome--duas { font-size: 22px; line-height: 1.05; text-transform: uppercase; }
+.lateral__nome { color: var(--abissal); text-shadow: 2px 2px 0 var(--ambar); }
 .lateral__info { font-family: var(--mono); font-size: 8px; letter-spacing: .12em; margin-top: auto; }
-.face--dir .lateral__info { color: var(--areia); }
 
 /* Verso */
 .verso { position: absolute; left: 0; right: 0; top: 0; bottom: 36px; padding: 16px 18px 10px; display: flex; flex-direction: column; gap: 7px; }
-.verso__titulo { font-family: var(--titulo); font-size: 24px; line-height: 1; margin: 0; }
+.verso__titulo { font-family: var(--titulo); font-size: 22px; line-height: 1; margin: 0; text-transform: uppercase; }
 .verso__texto { font-size: 11px; line-height: 1.4; margin: 0; }
 .verso__frase { font-family: var(--titulo); font-size: 14px; line-height: 1.15; color: var(--ferrugem); margin: 0; }
 .verso__ficha { font-family: var(--mono); font-size: 9.5px; line-height: 1.5; margin: 0; padding: 6px 8px; border: 2px solid var(--abissal); background: var(--branco-papel); }
@@ -358,3 +357,6 @@ a.jogo:hover { color: var(--abissal); transform: translateY(-4px); box-shadow: 8
 .verso .postit--a { background: var(--ambar); transform: rotate(-5deg); font-size: 14px; }
 .verso .postit--b { background: var(--menta); transform: rotate(3deg); font-size: 10px; }
 .verso .postit--c { background: #F7B7A3; transform: rotate(-2deg); font-size: 12.5px; }
+
+/* O nome do jogo é logo: sempre em caixa alta */
+.jogo__nome { text-transform: uppercase; }
