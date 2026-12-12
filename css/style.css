@@ -113,55 +113,100 @@ a:hover { color: var(--abissal); }
 
 /* Frente: a ilustração do PC de tubo no cubículo */
 .arte { position: absolute; inset: 0; }
-.arte__lampada { position: absolute; left: 50%; top: 10px; width: 120px; height: 10px; margin-left: -60px; background: #F4F7F0; border: 2px solid var(--abissal); box-shadow: 0 0 18px 6px rgba(244, 247, 240, .45); }
-.arte__topo { position: absolute; left: 14px; right: 14px; top: 30px; display: flex; flex-direction: column; gap: 2px; }
+.arte__topo { position: absolute; left: 14px; right: 14px; top: 34px; display: flex; flex-direction: column; gap: 2px; }
 .arte__marca { font-family: var(--mono); font-size: 9px; letter-spacing: .14em; color: var(--areia); }
 .arte__titulo { font-family: var(--titulo); font-size: 28px; line-height: 1; color: var(--areia); text-shadow: 3px 3px 0 var(--abissal); }
-.arte__slogan { font-family: var(--titulo); font-size: 13px; line-height: 1.15; color: var(--ambar); text-shadow: 1px 1px 0 var(--abissal); }
+.arte__slogan { font-family: var(--titulo); font-size: 12px; line-height: 1.2; color: var(--ambar); text-shadow: 1px 1px 0 var(--abissal); }
 .arte .postit { width: 52px; min-height: 52px; padding: 5px; font-size: 7px; box-shadow: 2px 2px 0 rgba(0, 18, 25, .35); }
-.arte .postit--a { left: 18px; top: 128px; background: var(--ambar); transform: rotate(-6deg); }
-.arte .postit--b { right: 18px; top: 122px; background: var(--menta); transform: rotate(5deg); }
+.arte .postit--a { left: 14px; top: 140px; background: var(--ambar); transform: rotate(-6deg); }
+.arte .postit--b { right: 14px; top: 136px; background: var(--menta); transform: rotate(5deg); }
 .arte__mesa { position: absolute; left: 0; right: 0; bottom: 0; height: 96px; background: var(--laranja); border-top: 3px solid var(--abissal); }
 .arte__mesa::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(0, 18, 25, .08) 0 2px, transparent 2px 14px); }
-.monitor { position: absolute; left: 50%; bottom: 66px; width: 130px; margin-left: -65px; }
+.monitor { position: absolute; left: 50%; bottom: 74px; z-index: 2; width: 130px; margin-left: -65px; }
 .monitor__corpo { position: relative; height: 112px; background: var(--areia); border: 3px solid var(--abissal); border-radius: 8px 8px 6px 6px; padding: 10px 10px 20px; }
 .monitor__tela { height: 100%; background: var(--abissal); border: 3px solid #C9B98A; border-radius: 12px / 9px; padding: 6px 8px; font-family: var(--tela); font-size: 13px; line-height: 1.1; color: var(--ambar); box-shadow: inset 0 0 12px rgba(238, 155, 0, .25); }
 .monitor__led { position: absolute; right: 10px; bottom: 6px; width: 6px; height: 6px; border-radius: 50%; background: var(--turquesa); }
 .monitor__pe { width: 60px; height: 12px; margin: 0 auto; background: #C9B98A; border: 3px solid var(--abissal); border-top: none; }
-.teclado { position: absolute; left: 50%; bottom: 36px; width: 120px; height: 16px; margin-left: -60px; background: var(--areia); border: 3px solid var(--abissal); border-radius: 3px; background-image: repeating-linear-gradient(90deg, transparent 0 8px, rgba(0, 18, 25, .25) 8px 9px); }
-.arte .caneca { position: absolute; left: 18px; bottom: 44px; width: 24px; height: 28px; background: var(--branco-papel); border: 2px solid var(--abissal); border-radius: 0 0 4px 4px; }
-.arte .planta { position: absolute; right: 18px; bottom: 42px; width: 30px; height: 56px; }
-.arte .planta__vaso { position: absolute; left: 4px; bottom: 0; width: 22px; height: 20px; background: var(--ferrugem); border: 2px solid var(--abissal); }
-.arte .planta__folha { position: absolute; bottom: 18px; left: 12px; width: 5px; height: 32px; background: #8E8A5A; border-radius: 4px 4px 0 0; transform-origin: bottom center; }
-.arte .planta__folha:nth-child(2) { transform: rotate(-40deg); height: 26px; }
-.arte .planta__folha:nth-child(4) { transform: rotate(48deg); height: 22px; background: #9A8A5C; }
-.arte__listras { position: absolute; left: 0; right: 0; bottom: 0; height: 20px; display: flex; flex-direction: column; }
-.arte__listras span { flex: 1; }
-.arte__listras span:nth-child(1) { background: var(--ambar); }
-.arte__listras span:nth-child(2) { background: var(--ferrugem); }
-.arte__listras span:nth-child(3) { background: var(--vinho); }
 .cursor { display: inline-block; width: 7px; height: 12px; background: var(--ambar); vertical-align: -2px; animation: piscar 1s steps(1) infinite; }
 @keyframes piscar { 50% { opacity: 0; } }
 
-/* Laterais, topo e verso */
-.lateral { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 14px 0; }
-.lateral__nome { writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--titulo); font-size: 30px; line-height: 1; }
-.face--dir .lateral__nome { color: var(--areia); text-shadow: 2px 2px 0 var(--turquesa); }
-.lateral__info { writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--mono); font-size: 9px; letter-spacing: .12em; }
-.face--dir .lateral__info { color: var(--areia); }
-.lateral__listras { width: 100%; height: 24px; display: flex; flex-direction: column; }
-.lateral__listras span { flex: 1; }
-.lateral__listras span:nth-child(1) { background: var(--ambar); }
-.lateral__listras span:nth-child(2) { background: var(--ferrugem); }
-.lateral__listras span:nth-child(3) { background: var(--vinho); }
 .face--topo .logo-caixa { font-family: var(--titulo); font-size: 30px; color: var(--abissal); text-shadow: 2px 2px 0 var(--areia); }
-.verso__titulo { font-family: var(--titulo); font-size: 26px; line-height: 1; margin: 0; }
-.verso__slogan { font-family: var(--titulo); font-size: 13px; color: var(--ferrugem); margin: 0; }
-.verso__texto { font-size: 11.5px; line-height: 1.4; margin: 0; }
-.verso__ficha { font-family: var(--mono); font-size: 9.5px; line-height: 1.5; margin: 0; padding: 8px; border: 2px solid var(--abissal); background: var(--branco-papel); }
+.codigo { width: 90px; height: 30px; background: var(--branco-papel) repeating-linear-gradient(90deg, var(--abissal) 0 2px, transparent 2px 4px, var(--abissal) 4px 7px, transparent 7px 9px, var(--abissal) 9px 10px, transparent 10px 13px); border: 4px solid var(--branco-papel); }
+
+
+/* Lâmpada fluorescente de tubo, das antigas */
+.lampada { position: absolute; left: 50%; top: 8px; width: 132px; height: 20px; margin-left: -66px; background: #6F7A78; border: 2px solid var(--abissal); border-radius: 3px; display: flex; flex-direction: column; justify-content: center; gap: 3px; padding: 0 8px; box-shadow: 0 6px 18px 4px rgba(244, 247, 240, .35); }
+.lampada span { height: 4px; border-radius: 3px; background: #F8FBF4; box-shadow: 0 0 6px 2px rgba(248, 251, 244, .9); position: relative; }
+.lampada span::before, .lampada span::after { content: ""; position: absolute; top: -1px; width: 5px; height: 6px; background: #3D4644; border-radius: 1px; }
+.lampada span::before { left: -6px; }
+.lampada span::after { right: -6px; }
+.palco .lampada span:first-child { animation: tremer-tubo 6s infinite; }
+@keyframes tremer-tubo { 0%, 90%, 100% { opacity: 1; } 91% { opacity: .35; } 92% { opacity: 1; } 94% { opacity: .5; } }
+
+/* Itens da mesa */
+.garrafa { position: absolute; left: 22px; bottom: 50px; width: 20px; height: 50px; background: rgba(148, 210, 189, .75); border: 2px solid var(--abissal); border-radius: 6px 6px 4px 4px; z-index: 2; }
+.garrafa__tampa { position: absolute; left: 3px; top: -8px; width: 10px; height: 7px; background: var(--petroleo); border: 2px solid var(--abissal); border-radius: 2px; }
+.garrafa__rotulo { position: absolute; left: -2px; right: -2px; top: 18px; height: 12px; background: var(--ambar); border-top: 2px solid var(--abissal); border-bottom: 2px solid var(--abissal); }
+.teclado { position: absolute; left: 50%; bottom: 42px; width: 128px; height: 26px; margin-left: -64px; background: var(--areia); border: 2px solid var(--abissal); border-radius: 4px 4px 6px 6px; box-shadow: 0 4px 0 #C9B98A; padding: 3px 4px; z-index: 2; transform: perspective(200px) rotateX(28deg); transform-origin: 50% 100%; }
+.teclado__teclas { height: 12px; background:
+  repeating-linear-gradient(90deg, #F6EBCB 0 7px, var(--abissal) 7px 8px),
+  repeating-linear-gradient(0deg, transparent 0 5px, var(--abissal) 5px 6px); background-blend-mode: multiply; border: 1px solid var(--abissal); }
+.teclado__espaco { width: 54px; height: 5px; margin: 2px auto 0; background: #F6EBCB; border: 1px solid var(--abissal); border-radius: 2px; }
+.mouse { position: absolute; right: 30px; bottom: 44px; width: 18px; height: 24px; background: var(--areia); border: 2px solid var(--abissal); border-radius: 9px 9px 8px 8px; z-index: 3; box-shadow: 0 3px 0 #C9B98A; }
+.mouse span { position: absolute; left: 7px; top: 2px; width: 2px; height: 8px; background: var(--abissal); }
+.fio { position: absolute; right: 36px; bottom: 64px; width: 40px; height: 30px; z-index: 1; }
+.cacto { position: absolute; right: 12px; bottom: 92px; width: 30px; height: 50px; z-index: 1; }
+.cacto__vaso { position: absolute; left: 4px; bottom: 0; width: 22px; height: 16px; background: var(--ferrugem); border: 2px solid var(--abissal); clip-path: polygon(0 0, 100% 0, 86% 100%, 14% 100%); }
+.cacto__corpo { position: absolute; left: 10px; bottom: 13px; width: 11px; height: 34px; background: #4F8A55; border: 2px solid var(--abissal); border-radius: 6px 6px 0 0; background-image: repeating-linear-gradient(90deg, transparent 0 3px, rgba(0, 18, 25, .25) 3px 4px); }
+.cacto__braco { position: absolute; width: 8px; height: 14px; background: #4F8A55; border: 2px solid var(--abissal); border-radius: 5px 5px 0 0; }
+.cacto__braco--e { left: 3px; bottom: 26px; }
+.cacto__braco--d { right: 1px; bottom: 30px; height: 11px; }
+
+/* Faixa retrô que dá a volta na caixa, na mesma altura em todas as faces */
+.faixa { position: absolute; left: 0; right: 0; bottom: 12px; height: 24px; display: flex; flex-direction: column; z-index: 4; pointer-events: none; }
+.faixa span { flex: 1; }
+.faixa span:nth-child(1) { background: var(--ambar); }
+.faixa span:nth-child(2) { background: var(--ferrugem); }
+.faixa span:nth-child(3) { background: var(--vinho); }
+
+/* Laterais */
+.lateral { position: absolute; left: 0; right: 0; top: 0; bottom: 36px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 16px 0 18px; }
+.lateral__selo { width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-weight: 700; font-size: 12px; line-height: 1; }
+.face--dir .lateral__selo { border: 2px solid var(--areia); color: var(--areia); }
+.face--esq .lateral__selo { border: 2px solid var(--abissal); color: var(--abissal); }
+.lateral__nome, .lateral__info { writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; line-height: 1; white-space: nowrap; }
+.lateral__nome { font-family: var(--titulo); font-size: 30px; }
+.face--dir .lateral__nome { color: var(--areia); text-shadow: 2px 2px 0 var(--turquesa); }
+.lateral__info { font-family: var(--mono); font-size: 9.5px; letter-spacing: .14em; }
+.face--dir .lateral__info { color: var(--areia); }
+
+/* Verso */
+.verso { position: absolute; left: 0; right: 0; top: 0; bottom: 36px; padding: 16px 18px 10px; display: flex; flex-direction: column; gap: 7px; }
+.verso__titulo { font-family: var(--titulo); font-size: 24px; line-height: 1; margin: 0; }
+.verso__texto { font-size: 11px; line-height: 1.4; margin: 0; }
+.verso__frase { font-family: var(--titulo); font-size: 14px; line-height: 1.15; color: var(--ferrugem); margin: 0; }
+.verso__ficha { font-family: var(--mono); font-size: 9.5px; line-height: 1.5; margin: 0; padding: 6px 8px; border: 2px solid var(--abissal); background: var(--branco-papel); }
 .verso__rodape { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; gap: 8px; }
 .verso__marca { font-family: var(--titulo); font-size: 18px; text-shadow: 2px 1px 0 var(--ambar); }
-.codigo { width: 90px; height: 30px; background: var(--branco-papel) repeating-linear-gradient(90deg, var(--abissal) 0 2px, transparent 2px 4px, var(--abissal) 4px 7px, transparent 7px 9px, var(--abissal) 9px 10px, transparent 10px 13px); border: 4px solid var(--branco-papel); }
+
+/* Citação na página do jogo */
+.citacao { font-family: var(--titulo); font-size: clamp(24px, 2.6vw, 32px); line-height: 1.15; color: var(--ferrugem); border-left: 0; padding: 18px 22px; background: var(--areia); border-radius: 16px; transform: rotate(-1deg); }
+
+/* Post-its escritos à mão, com textura de papel */
+.postit { background-image:
+  linear-gradient(170deg, rgba(255, 255, 255, .35), transparent 45%),
+  radial-gradient(rgba(0, 18, 25, .07) .8px, transparent 1.2px),
+  linear-gradient(225deg, rgba(0, 18, 25, .18) 0, transparent 14px);
+  background-size: auto, 3px 3px, auto; font-weight: 400; }
+.postit::before { content: ""; position: absolute; left: 50%; top: -7px; width: 34px; height: 12px; margin-left: -17px; background: rgba(233, 216, 166, .7); transform: rotate(-3deg); }
+.postit--a { font-family: 'Caveat', cursive; font-weight: 600; font-size: 19px; line-height: 1; }
+.postit--b { font-family: 'Permanent Marker', cursive; font-size: 13px; line-height: 1.15; }
+.postit--c { font-family: 'Gochi Hand', cursive; font-size: 16px; line-height: 1.05; }
+.postit--d { font-family: 'Shadows Into Light', cursive; font-size: 16px; line-height: 1.1; font-weight: 700; }
+.postit--e { font-family: 'Caveat', cursive; font-weight: 600; font-size: 19px; line-height: 1; }
+.arte .postit::before { width: 18px; height: 7px; margin-left: -9px; top: -4px; }
+.arte .postit--a { font-size: 11px; }
+.arte .postit--b { font-size: 7.5px; }
 
 /* Seções */
 .secao { padding-top: 88px; padding-bottom: 88px; display: flex; flex-direction: column; gap: 32px; }
